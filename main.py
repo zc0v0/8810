@@ -1,3 +1,4 @@
+# -*- coding: utf-8 -*-
 import pygame
 from settings import *
 from game import Game
